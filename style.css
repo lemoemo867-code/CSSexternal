@@ -1,0 +1,57 @@
+body
+{
+    background-color: darkblue;
+    background-repeat:no-repeat;
+    background-position:top center;
+}
+.a
+{
+    background-image:linear-gradient(to left,purple,coral)
+    }
+.d1
+{
+    background-color: indigo;
+}
+
+    h2  
+    {
+        color: coral;
+    }
+    p 
+    {
+        color: white;
+    }
+        
+         .star {
+            width: 60px;
+              height: 60px;
+               background-color: yellow;
+            border-radius: 50%;
+            animation: ;
+              
+                }
+                    
+                      .star {
+                         width: 60px;
+                          height: 60px;
+                         background-color: yellow;
+                         border-radius: 50%;
+                         animation: twinkle 2s infinite alternate;
+                                        }
+                    
+                          @keyframes twinkle {
+                                from {
+                                    background-color: yellow;
+                                    }
+                    
+                                   to {
+                                        background-color: white;
+                                    }
+                                   }
+                                   .f1
+                                   {
+                                    color:coral;
+                                   }
+                    
+                                       
+               
